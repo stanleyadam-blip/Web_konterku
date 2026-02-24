@@ -1,0 +1,72 @@
+/* ====== MENU PAGE STYLE (Gradient Ungu Elegan) ====== */
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* 💜 Gradient ungu lembut dan elegan */
+  background: linear-gradient(135deg, #8e2de2, #4a00e0);
+  color: #fff;
+}
+
+h2 {
+  color: #fff;
+  margin-bottom: 5px;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+h5 {
+  color: #f0f0f0;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+/* 💎 Box tengah */
+.center-box {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 50px 70px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* ✨ Style tombol elegan */
+button {
+  width: 200px;
+  padding: 12px 0;
+  margin: 10px;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 15px;
+
+  /* Gradient ungu */
+  background: linear-gradient(90deg, #a18cd1, #fbc2eb);
+  box-shadow: 0 4px 15px rgba(162, 99, 255, 0.4);
+}
+
+/* Hover efek glowing */
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 6px 20px rgba(255, 130, 255, 0.6);
+  background: linear-gradient(90deg, #c471f5, #fa71cd);
+}
+
+/* 🔒 Tombol logout beda warna */
+button.logout {
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+}
+
+button.logout:hover {
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+  box-shadow: 0 6px 20px rgba(255, 160, 200, 0.6);
+}
